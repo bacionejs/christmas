@@ -5,7 +5,7 @@ let N=600,X=E('canvas',{width:N,height:N,className:'game'}).getContext('2d'),{si
 path=(a,m,p=new Path2D)=>{for(let k=0;k<=!!m;k++)a.forEach((v,i)=>p[i?'bezierCurveTo':'moveTo'](...v.map((n,j)=>k&&!(j%2)?-n:n)));return p},
 pen=(p,x,y,sx,sy,f,k,w,r=0,dy=0)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(sx,sy);X.translate(0,dy);X.lineWidth=w;X.fillStyle=f;X.strokeStyle=k;X.fill(p);X.stroke(p);X.restore()},
 grad=(c,...s)=>{let g=c.length>4?X.createRadialGradient(...c):X.createLinearGradient(...c);return s.forEach(([o,v])=>g.addColorStop(o,v)),g},
-Alien=path([[-1,-3],[-10,7,-5,-4,-11,6],[4,6,9,6,5,0],[11,9,-9,3,0,-2],[4,-4,0,-1,0,-5],[4,-2,4,-7,-4,-6],[-5,-8,-7,-5,-4,-6],[2,-5,-3,-4,-1,-3]]),
+Alien=path([[-1,-3],[-10,7,-5,-4,-11,6],[4,6,9,6,5,0],[11,9,-9,3,0,-2],[4,-4,-0.1,-1,0,-5],[4,-2,4,-7,-4,-6],[-5,-8,-7,-5,-4,-6],[2,-5,-3,-4,-1,-3]]),
 UFO=path([[0,-3],[7,-2,10,0,0,-5],[10,0,0,-5,10,0],[0,3,10,0,0,3]],1),
 Gift=path([[0,3],[2,-2,-7,0,2,1],[4,1,3,1,3,3]],1),
 Tree=path([[0,6],[1,4,4,6,3,4],[5,6,4,5,2,1],[3,2,3,2,1,-3],[2,-2,2,-2,0,-6]],1),
