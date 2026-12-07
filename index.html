@@ -89,8 +89,8 @@ Ufo={draw(dt){
 SCENE=[Run,Sky,Hills,Trees,Presents,Ufo,Player,{draw(){
   X.fillStyle='#fff';X.font='10px sans-serif';X.textAlign='left';X.fillText(s.S,16,30);
   if(s.phase=='over'){
-    X.textAlign='center';X.font='bold 48px sans-serif';X.fillText('GAME OVER',N/2,N/2-30);
-    X.font='22px sans-serif';X.fillText('Mom and Dad caught you!',N/2,N/2+5);
+    X.textAlign='center';
+    X.font='22px sans-serif';X.fillText('Your parents caught you!',N/2,N/2+5);
     X.fillText('Presents: '+s.S,N/2,N/2+38);
     X.font='16px sans-serif';X.fillText('Tap to restart',N/2,N/2+72);
   }}}];
