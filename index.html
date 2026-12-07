@@ -1,5 +1,4 @@
-<script>onload=()=>{
-element('style').textContent='body{margin:0;height:100vh;display:grid;place-items:center;background:#224}.game{width:100vmin;aspect-ratio:1}';
+<script>onload=()=>{element('style').textContent='body{margin:0;height:100vh;display:grid;place-items:center;background:#224}.game{width:100vmin;aspect-ratio:1}';
 let N=600,X=element('canvas',{width:N,height:N,className:'game'}).getContext('2d'),{sin,cos,tan,atan2,random,min,max,abs}=Math,
 us=2,bt=us*5/3,w0=us*7/3,w1=us*5,A,s,endAt=0,p,
 path=(a,m,p=new Path2D)=>{for(let k=0;k<=!!m;k++)a.forEach((v,i)=>p[i?'bezierCurveTo':'moveTo'](...v.map((n,j)=>k&&!(j%2)?-n:n)));return p},
