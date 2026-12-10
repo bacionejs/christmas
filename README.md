@@ -11,8 +11,7 @@
 
 The source-code fits on a 3x5 card  
 
-<a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/christmas/main/index.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/77c683ad-fa04-4015-8de7-2af25014460c" /></a>
-
+<a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/christmas/main/index.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/0c7962f8-0652-4c78-b245-6f9bccbbaaba" /></a>
 
 ---
 
