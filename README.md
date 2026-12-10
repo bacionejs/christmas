@@ -6,6 +6,16 @@
 [Play Game](https://bacionejs.github.io/christmas)
 
 ---
+
+**No server. No external dependencies**  
+
+The source-code fits on a 3x5 card  
+
+<a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/christmas/main/index.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/77c683ad-fa04-4015-8de7-2af25014460c" /></a>
+
+
+---
+
 Alien (7 curves)
 Little alien, big mischievous grin, cheeks flapping back in the wind, santa hat, red clothes, red sled  
 
