@@ -1,5 +1,5 @@
  
-<img width="100%" alt="game" src="https://github.com/user-attachments/assets/a392ec15-7614-4985-a9e2-2f268dd27de3" />
+<img width="100%" alt="game" src="https://github.com/user-attachments/assets/460c315a-5fc3-4c2f-b24d-a39f4856513f" />
 
 ---
 
