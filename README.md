@@ -1,5 +1,9 @@
  
 
+<img width="100%" alt="game" src="https://github.com/user-attachments/assets/85144201-08dd-49d8-8d67-d5e3da21c064" />
+
+---
+
 [Play Game](https://bacionejs.github.io/christmas)
 
 ---
