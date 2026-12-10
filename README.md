@@ -7,7 +7,7 @@
 
 ---
 
-**No server. No external dependencies**  
+**No external dependencies**  
 
 The source-code fits on a 3x5 card  
 
