@@ -7,5 +7,29 @@
 [Play Game](https://bacionejs.github.io/christmas)
 
 ---
+Alien (7 curves)
+Little alien, big mischievous grin, cheeks flapping back in the wind, santa hat, red clothes, red sled  
 
-[Only 17 curves in total](https://bacionejs.github.io/bacionejs/view.html#z=zVhrj9s2Fv2uX8HY2EhKSFqS5cdIlrPNpO0W6CJFk-7OdjBYUBIlMZZEgaRfnfq_L0jJnkeatsDuh0Umtnj5uPccnkteefXi3fvrj__64WtQqaZeWyv9BWrSlsmItiNtoCRfW6uGKgKyighJVTLaqgItda9iqqbr60owqRoiwfVWFHQfgQ8V6ahcTfr-YXpLGpqMdozuOy7UCGS8VbRVyWjPclUlOd2xjCLTgIC1TDFSI5mRmiY-BOd5qGAqyfiOCh2AVEftIBKcq3uE0jIaU1r4BYkRKspoHATTGKFmq2gejefzRYxQRkQejYuiiBGqWUujcZbl_fMmGgckTPNFnPIDkuwX1pZRykVOBUr54WS9gq-iKKUFF1Q_kUJRcf9oLGsrKpg6WX9taM4IcDpBCyokynjNBZJZRRsa5URs3HsTc9Ry5dzmRBGkdF8yqllZqdGdO6AJgnCAQmnxAOXqKr1ACbIgm5ELmjAMFwtyAXSVFqdTT9ATPzqI0d3_0oulxQNTnh_vK6pRRL7n_SVuiChZG3mx3rOi5vuoYnlO25NlhqYk25SCb9s82hHh6Hjc2NA1tIvSjQveqsgPu8PEx1Mgj1LRBm0ZRKTraop6Axx9oCWn4KfvRlCSViJJBSvijuS53puM1JnjB90BvAa03TmSFBQRQQliraQKKd5Brzu4LvDn3QH80fCUK8WbfsbJaghr7xty6OUb-b7ndYf4t2gAZKt4nDPZ1eQYFTU9xPoD5UzQTDHeRhmvt017snTqUXGveyMPDBP7ZQbvke91h5NV-feaIC1CGvl4KmhzcXeyOiy36f3Q1ng84D0h2Gx2z3G_BL4StDlZY8H3snfvA39wz1o0oPIuIErB8lh_IEWbriaKoh6DjATtKFFOCP1CuHFJukhTerJkj_Xz3ddic-M-5yK_OwDJa5aDvlNL79yJBMnZVpr1Lnus-fgT3D6F8Zkuh-BAzna_y_5SI0nvz_7SmmebJzQu9U7sK6Yokh3JaNTyvSDdc4-xogeFLkZa16yTTJ4s2ZC6frb-7--c8ahpOsPzcTC7-EPae5QKSjZoz0Ue6w9k2o-sJ4v8mV039JKalS1iijYyymirqIg_baVixRENx_tgPlkZaXdEPkPzKGX6JDmgx0nTd5kYBrN5JrKjmUKCKMYj_5kglt0hfiSrcTi7ejiPH_wtAp269xYAvc5_V7_BoN8nY_S05wNI16sCgLPCz9I05pO1mgxX1moyXK36FNRXJGHtcN9SsbZWBFSCFsmoUqqT0WRSMlVtU5zxZpKSjPGWfpKT7HzzjtZ_btxqQrQT_7M7G3xLGnq5tyt_ba06kNVEymQkt-lo_b6tj8BfgJT-wqgA2VbsqASsBYorUq8m3RmSiT5nO8DyZKQ5Gq1Xk5ztdP8AUmaCdWptZbyVCrxN7HPwl4jxAIPxyY5miouUHN_Y8TCjI6pKHAIb2CUt3YMfiKqCd26yvi-4cGqqwCbx4s0qefGiiTevX7sEF1x8TbLKcXaQucm6u2Vv7B7KtUbykduR3XDzcOdgjHe4IZ3jtPCTm6w3L1--cD79JXDfoDZqXdeNBVVb0YLudA6pFCRPnBuYQYyx1KHoMMokwzVtS1Wtwzc3OBOUKPojyRmpv9Vypa3SzjI3Ond-z1pKxNPOWD6Ef8vh7s5N1iUmeX6tz4IPincOh7uHqMpTbA1hSbOhya11r6uvyP6qZrQFzmLYP9eGLVc0sr9nStUUEN0NQcpK0DCZVYzu-FaCUrAWgqyidCNBUZOuY20JdJIZAVQU7FmbQyBJqwioiIJA0BxkNVcVlX1D1jS3oQU6JaPbWx-i6R28RUu4gGgKUQjRFZzfwds5nEPfh3O4gN4dvPWn8AqiBZzCAKLA9KMQ-vgKIl-bZr0pgHM9CgUQ6UX0ikuIZuZvsIWm4Zvp2vkdbCIPWqCMbm89Pdwz_j1oj6_olX0Hb_F0Bu3xPJ2bxiyA9ni6CPvGHNpjGk5NYwntcRYE-tmH9njh-_bdHbTAJrLHwSyw4T7CM1jKaIpnUEZLeIiWV_AY-bM5zI8RmuEQksiHFjC11NvXdr85yeJlk3gvu-T_gi77BM8i-umb98AJn0vop2_eQ6MDvgd7pirQEUFbBVgrWU4hkJSIrAIpJQ3gLQQ15xsto4ILLSEmQN2L8LHyjCBBVrE6hzrHjuZ9ACgOBO0EldqBVIJlanAnHzTmQRRqdAaU70H9z2A7P8-M1Wz69DxA0-wv8AwuofkKPW0NPc8Ixn8QzHwwG8mkNck2Rgw-tFPKSnqWQLuta7iPPCijEB4i35vBY7T09MZ7kER4Pvt830Oz50_D9-EUTyHycAjRHPtnFMjT1ilefAHKFC6glocHfQ3h0SZ-ywoFnOD5Ln7XdFxKltb0zWMm9VqBEccCejCAvpGIr53BKZw-IUeP8vEM4tCEcc6qouizKtRZRWfhOV-Wj_NlFvgmX6Y6X0IooyC4sOZPDW1m7d_Ml-Blk_gDd38Y8CMqPgpKf0PQj_Eb2cAQhnAOp1DvywzOYQhnw9I64fT_IVGNZ_NhJPecnSnEM8PN1cDNPF3254rmJlhcuPGnwQM3fhg84sacJf7sgZ2r2XCafIGd8BE7_yUc-2TdXa4YfcUnOc-2DW0VLqn6uqb68e3xu9yxda_twndJfzLg_i3_B3ag9Y-6fPv1Vx_-nARzL7b6u-py1fFkrauz3ol-LXhw0l-Vgx_HHkot24XZF8f01aftxnpJ3P_ikOG-qEx-fvUuvri6STKN4lqXrwfl2EHez7rB5uxx3r36eRL4Hhy-z31kRx03vsFKkFbq-tDh-AA5PmpjP5NjCTmWT0d5kOP8OKxS1jwl9Vd1V5GEYxLf4ILV9QddMSa6wnBudHnBcek-xNsluhxyOO6UXr4ZltITnc40WOFwvHHvb7B-M_inwc7x_hXHpZxwLF_5eKaDVIJvaO-M483F4nTuySwpqFRcaJgX5-qLhOds1_OmMGtbKv728e_fJ_YqXduvOdZ599peTdL1yrzj9EaujHGwPDghX3RCbDcm2BTKXIPbxAQrIkqqEvvfaU3ajR0TLGid2C3nHW2p0Abzs1Riv-9oqwuYf5gKE7wlR91Juo62-bW-cpysh0pEPpgdBYkba1E_HWfeWq2TG-sCf6huV5OhtJ_0P65Z_wE)
+https://bacionejs.github.io/vectorbay?curves=7&m=0&p=[[1,-3],[-8,7,-3,-4,-9,6],[6,6,11,6,7,0],[13,9,-7,3,2,-2],[6,-4,1.9,-1,2,-5],[6,-2,6,-7,-2,-6],[-3,-8,-5,-5,-2,-6],[4,-5,-1,-4,1,-3]]
+
+---
+
+UFO (4 curves)
+UFO, window with parent inside, search beam on, looking for their little mischievous alien child, grayscale to represent strict parents
+
+https://bacionejs.github.io/vectorbay?curves=4&p=[[0,-4],[-5,-2,11,3.3,-0.4,-6.1],[10,0,-0.3,-3.7,10,0],[0,3,10,0,0,3],[3,7,1,6,0,100]]
+
+---
+
+Gift (2 curves)
+Impossible?
+
+https://bacionejs.github.io/vectorbay?curves=2&p=[[0,3],[2,-2,-7,0,2,1],[4,1,3,1,3,3]]
+
+---
+
+Tree (4 curves)
+
+https://bacionejs.github.io/vectorbay?curves=4&p=[[0,6],[1,4,4,6,3,4],[5,6,4,5,2,1],[3,2,3,2,1,-3],[2,-2,2,-2,0,-6]]
+
+
