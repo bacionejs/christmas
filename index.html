@@ -7,7 +7,7 @@ pen=(p,x,y,sx,sy,f,k,w,r,dy)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(sx,
 grad=(c,...s)=>{let g=c.length>4?X.createRadialGradient(...c):X.createLinearGradient(...c);return s.forEach(([o,v])=>g.addColorStop(o,v)),g},
 alienpath=path([[1,-3],[-8,7,-3,-4,-9,6],[6,6,11,6,7,0],[13,9,-7,3,2,-2],[6,-4,1.9,-1,2,-5],[6,-2,6,-7,-2,-6],[-3,-8,-5,-5,-2,-6],[4,-5,-1,-4,1,-3]]),   aliengrad=grad([0,-8,0,6],[0,'#9e9'],[.35,'#6b6'],[.52,'#374'],[.56,'#e43'],[.8,'#c22'],[1,'#711']),
 ufopath=path([[0,-4],[-5,-2,11,3.3,-0.4,-6.1],[10,0,-0.3,-3.7,10,0],[0,3,10,0,0,3],[17.5,8,17.5,400,0,400]],1),                                          ufograd=grad([0,-6,0,400],[0,'black'],[.1,'beige']),
-giftpath=path([[0,3],[2,-2,-7,0,2,1],[4,1,3,1,3,3]],1),                                                                                                  giftgrad=grad([-2,-1.5,.4,0,0,6],[0,'#ff9'],[.45,'#e54'],[1,'#811']),
+giftpath=path([[0,3],[2,-2,-7,0,2,1],[4,1,3,1,3,3]],1),                                                                                                  giftgrad=grad([0,-1,0,4.5],[0,'#fff'],[.5,'#fff'],[.5,'#e22'],[1,'#811']),
 treepath=path([[0,6],[1,4,4,6,3,4],[5,6,4,5,2,1],[3,2,3,2,1,-3],[2,-2,2,-2,0,-6]],1),                                                                    treegrad=grad([-2,-3,.5,0,0,9],[0,'#6b8'],[.55,'#274'],[1,'#132']),
 hill=(x,l)=>N*[.5,.62,.75][l]+sin(x*.006+l*2)*(30+l*7)+sin(x*.014+l)*(8+l*3),
 slope=x=>atan2(hill(x+2,2)-hill(x-2,2),4),
@@ -34,7 +34,7 @@ Alien={draw(dt){
   let {ufo:U,alien:A}=S,x=A.x-S.camera,y=A.y,c=1,r=A.r;
   if(S.phase=='beam'){S.abduction+=dt/2.2;let q=min(1,S.abduction);q=q*q*(3-2*q);x+=(U.x-x)*q;y+=(U.y-y)*q;c=max(.001,1-q);r+=q*14;S.abduction>=1&&(S.phase='bye')}
   kick(dt);
-  S.phase!='bye'&&S.phase!='over'&&pen(alienpath,x,y,c*alienscale*(1-A.squash*.5),c*alienscale*(1+A.squash),aliengrad,'#252',.5,r,-5.4)}},
+  S.phase!='bye'&&S.phase!='over'&&pen(alienpath,x,y,c*alienscale*(1-A.squash*.5),c*alienscale*(1+A.squash),aliengrad,'black',.5,r,-5.4)}},
 Ufo={draw(dt){
   let{ufo:U,alien:A}=S;if(S.phase=='over')return;
   if(!U.on)return (U.wait-=dt)<=0&&(U.on=1,U.d=rnd()<.5?1:-1,U.x=U.d>0?-60:N+60,U.y=60+rnd()*70);
