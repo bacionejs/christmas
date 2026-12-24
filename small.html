@@ -1,0 +1,29 @@
+<body style=margin:0><canvas id=c height=600 style=width:100dvmin;background:#69c><script>with(Math)with(c.getContext`2d`){r=random
+G=x=>x*.35+sin(x*.006+2)*47+sin(x*.014+1)*15
+P=(s,f,p=new Path2D(s))=>(x,y,t)=>{save()
+translate(x,y)
+rotate(t)
+scale(3,3)
+fillStyle=f
+fill(p)
+restore()}
+S=P('M1-3C-8 7-3-4-9 6 6 6 11 6 7 0 13 9-7 3 2-2 6-4 2-1 2-5 6-2 6-7-2-6-3-8-5-5-2-6 4-5-1-4 1-3','#060')
+B=P('M0 2C2-3-7-1 2 0 4 0 3 0 3 2M0 2C-2-3 7-1-2 0-4 0-3 0-3 2','#900')
+x=y=v=t=0
+n=300
+g=[]
+onpointerdown=_=>y>G(x)-3&&(v=-10)
+setInterval(_=>{c.width=W=600
+x+=3.5
+y+=v+=.35
+y>(h=G(x))&&(y=h,v=0)
+t=atan2(G(x+2)-G(x-2),4)
+X=x-150
+Y=h-350
+for(;n<x+700;n+=140+r()*180)g.push([n,G(n)-60-r()*130,r()*9])
+fillStyle='#bdf'
+for(i=W;i-=2;)fillRect(i,G(i+X)-Y,2,W)
+g=g.filter(([i,j,k])=>hypot(i-x-20*sin(t),(j+=sin(x/70+k)*8)-y+20*cos(t))>40&&(B(i-X,j-Y),i>X))
+S(150,y-Y,t)
+fillStyle='#fff'
+for(i=60;i--;)fillRect(W-(i*i*37+X*(i%4+1)/4)%W,(i*i*53+x*(i%5+2)/16)%W,3,3)},17)}</script>

@@ -1,0 +1,18 @@
+<body style=margin:0><canvas id=c height=600 style=width:100dvmin;background:#69c><script>with(Math)with(c.getContext`2d`){
+D=(s,x,p,f)=>{a=[...s].map(v=>v.charCodeAt())
+setTransform(1,0,0,1,x,111+6*sin(p))
+beginPath()
+for(moveTo(...a.splice(0,2));a[0];)bezierCurveTo(...a.splice(0,6))
+fillStyle=f
+fill()}
+R=(f,x,y,w,h)=>fillRect(x,y,w,h,fillStyle=f)
+g=[];t=0;setInterval(_=>{t++
+c.width=W=600
+k=[]
+for(j=99;j--;)R("#fff",j*367%W+9*sin(t/30+j),(j*j+t*(1+j%2))%W,3,3)
+for(j=5;j--;)R("#743",x=W-(j*150+t*2)%750,y=540-j*37%90,100,W),R("#fff",x,y,100,9),R("#822",x+=35,y-=20,20,20),k.push([x,y])
+g=g.map(y=>y+4).filter(y=>!k.some(([x,n])=>hypot(x-77,y-n-3)<20)&&(R("#f22",80,y,14,14),R("#ff0",85,y,4,14),y<W))
+D("ZB]EZH]H`?fK]HcNfQ]T]]iQi`l]oWuZ{`rcr]o`xiflfofooo{orfxi{l{r`r?r9u<iHo?cBc9Z?]<T<NEQ?K<HBHBKEEHKENNKNNQTQNTQQNNKWKNHHNEBNEQ?W?ZB",6,t/9,"#911")
+for(i=4;i--;)D("Q]fZcTfN]T`NfNZNTKTHZK`K]EcHZNiKoKlNuNxToQlToWo]o`{]xfioiclrrccl]iTfQrQf?u?iKuN`BZNZQ]",96+i*98,t/9-i,"#532")
+},17)
+onclick=_=>g.push(210)}</script>
