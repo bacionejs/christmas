@@ -4,7 +4,9 @@
 
 ---
 
-[Play Game](https://bacionejs.github.io/christmas)
+[Christmas Curfew](https://bacionejs.github.io/christmas) (5362 bytes)  
+[Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) (966 bytes)  
+[Santa Delivers](https://bacionejs.github.io/christmas/santa.html) (1018 bytes)  
 
 ---
 
