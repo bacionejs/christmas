@@ -9,6 +9,7 @@ s.buffer=q
 s.loop=1
 s.connect(a.destination)
 s.start(T=a.currentTime)
+onclick=_=>a.resume()
 with(c.getContext`2d`)(d=_=>{t=(a.currentTime-T)*136/60
 fillStyle='#0004'
 fillRect(0,0,300,150)
