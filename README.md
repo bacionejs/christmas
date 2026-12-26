@@ -8,7 +8,7 @@ To play the rave music demo, click the screen.
   
 [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) (5362 bytes)  
 [Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) (966 bytes)  
-[Santa Delivers](https://bacionejs.github.io/christmas/santa.html) (1018 bytes)  
+[Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) (1018 bytes)  
 [New Year's Eve rave](https://bacionejs.github.io/christmas/rave.html) (870 bytes)  
 
 
@@ -40,4 +40,15 @@ https://bacionejs.github.io/vectorbay?curves=2&p=[[0,3],[2,-2,-7,0,2,1],[4,1,3,1
 
 https://bacionejs.github.io/vectorbay?curves=4&p=[[0,6],[1,4,4,6,3,4],[5,6,4,5,2,1],[3,2,3,2,1,-3],[2,-2,2,-2,0,-6]]
 
+---
+
+**Santa Delivers Gifts art:**  
+
+**Santa/Sleigh (21 curves)**  
+
+https://bacionejs.github.io/vectorbay?curves=21&m=0&p=[[0,-8],[1,-7,0,-6,1,-6],[2,-9,4,-5,1,-6],[3,-4,4,-3,1,-2],[1,1,5,-3,5,2],[6,1,7,-1,9,0],[11,2,8,3,8,1],[7,2,10,5,4,6],[4,7,4,7,7,7],[11,7,8,4,10,5],[11,6,11,8,2,8],[-9,8,-11,9,-10,5],[-6,7,-9,3,-8,3],[-11,0,-9,1,-10,-2],[-10,-4,-7,-3,-9,-5],[-10,-6,-8,-6,-8,-5],[-7,-7,-6,-5,-7,-4],[-4,-5,-4,-4,-3,-2],[-3,-4,-2,-3,-3,-4],[-4,-5,-1,-5,-4,-6],[-6,-4,-7,-8,-4,-7],[-3,-9,-1,-9,0,-8]]
+
+**Reindeer (14 curves)**  
+
+https://bacionejs.github.io/vectorbay?curves=14&m=0&p=[[-3,1],[4,0,3,-2,4,-4],[1,-2,2,-4,4,-4],[0,-4,-2,-5,-2,-6],[0,-5,2,-5,1,-7],[3,-6,0,-4,5,-5],[7,-5,6,-4,9,-4],[10,-2,7,-3,6,-2],[7,-1,7,1,7,2],[11,1,10,4,5,7],[5,3,6,8,8,3],[3,6,1,5,-2,4],[-3,8,-3,4,-9,9],[-9,5,-5,9,-4,2],[-8,0,-4,0,-3,1]]
 
