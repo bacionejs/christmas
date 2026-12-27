@@ -10,7 +10,7 @@ After opening an app, click anywhere.
   
 [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) (5362 bytes)  
 [Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) (966 bytes)  
-[Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) (1018 bytes)  
+[Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) (1006 bytes)  
 [New Year's Eve rave](https://bacionejs.github.io/christmas/rave.html) (870 bytes)  
 
 
