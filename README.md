@@ -3,8 +3,7 @@
 
 
 ---
-To play the games, click to jump.  
-To play the rave music demo, click the screen.  
+After opening an app, click anywhere.  
   
 [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) (5362 bytes)  
 [Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) (966 bytes)  
