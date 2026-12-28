@@ -4,15 +4,11 @@ q=a.createBuffer(1,564720,r=4e4),x=q.getChannelData``,l=v=0
 for(i in x){t=i/r,b=t*136/60,h=b%1,m=[55,55,43.65,49][b/8&3],S=f=>t*f%1*2-1,f=m*[4,6,8][b*4%3|0],g=.14-.12*cos(b/5.1)
 l+=g*v
 v+=g*(S(f)+S(f*1.01)-l-.2*v)
-x[i]=tanh(sin(150*h**.5)*(1-h)*1.5+(random()-.5)*((1-(b+.5)%1)**8+(b&1)*(1-h)**6)+S(m)*h*.6+l*.3)}s=a.createBufferSource()
-s.buffer=q
-s.loop=1
-s.connect(a.destination)
-s.start(T=a.currentTime)
+x[i]=tanh(sin(150*h**.5)*(1-h)*1.5+(random()-.5)*((1-(b+.5)%1)**8+(b&1)*(1-h)**6)+S(m)*h*.6+l*.3)}
+with(a.createBufferSource())buffer=q,loop=1,connect(a.destination),start(T=a.currentTime)
 onclick=_=>a.resume()
 with(c.getContext`2d`)(d=_=>{t=(a.currentTime-T)*136/60
-fillStyle='#0004'
-fillRect(0,0,300,150)
+fillRect(0,0,300,150,fillStyle='#0004')
 for(j=16;j--;stroke())strokeStyle=`hsl(${(t&-4)*19+j*150} 100%50%)`,beginPath(),moveTo(75+j%2*150,0),lineTo(150+200*sin(t/3+j/6),150)
 for(fillStyle='#537',j=23;j--;fill())beginPath(),ellipse(j*14,142+j*5%9+4*cos(t%1*6.3),10,16,0,0,7)
 requestAnimationFrame(d)})()}</script>
