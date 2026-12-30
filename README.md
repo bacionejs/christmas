@@ -21,8 +21,9 @@
 
 
 ---
-**Christmas Curfew art:**  
-  
+
+<p align="center"></b>A R T W O R K</p>
+
 **Alien (7 curves)**  
 Big mischievous grin, cheeks flapping back in the wind, santa hat, sled  
 
@@ -48,9 +49,7 @@ https://bacionejs.github.io/vectorbay?curves=2&p=[[0,3],[2,-2,-7,0,2,1],[4,1,3,1
 
 https://bacionejs.github.io/vectorbay?curves=4&p=[[0,6],[1,4,4,6,3,4],[5,6,4,5,2,1],[3,2,3,2,1,-3],[2,-2,2,-2,0,-6]]
 
----
 
-**Santa Delivers Gifts art:**  
 
 **Santa/Sleigh (19 curves)**  
   
