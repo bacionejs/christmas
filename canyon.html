@@ -1,0 +1,21 @@
+<meta charset=utf-8><canvas id=c style=position:fixed;inset:0><script>
+p=V=D=q=n=L=B=K=0,C=4,onpointerdown=e=>e.x<W/3?V=-1:e.x>W*2/3?V=1:K||(L=9,K=99)
+with(c.getContext`2d`)with(Math)setInterval(_=>{W=c.width=innerWidth,H=c.height=innerHeight,s=sin,P=w=>3*s(w*.15)+2*s(w*.37)
+K&&K--
+D?--D||(C=P(p+5)):(p+=.05,C+=V*.07,abs(C-P(p+5))>5&&(D=90,n=0))
+fillRect(0,0,W,H,fillStyle=D?'red':'#012')
+for(i=30;i;fill(),i--){z=i-p%1,w=i+(p|0)
+beginPath()
+for(a=0;a<W+9;a+=9)X=(a-W/2)*z*6/H+C,lineTo(a,H*.3+(5-min(6,max(0,abs(X-P(w))-4))-s(X+w*.5)*.4)*H/2/z)
+strokeStyle=`hsl(20 90%${70-i*2}%)`
+stroke()
+fillStyle=`hsl(270 45%${32-i}%)`
+lineTo(W,H)
+lineTo(0,H)}
+B?--B||(q=p+28,n++):q-p<4&&(q=p+28)
+z=q-p,Y=H*.45,X=W*(.5+.3*s(p/2)+(P(q)-C)/20),r=H/z*(B?1-B/40:.25)
+textAlign='center',font=r*2+'px a'
+fillText(B?'💥':'🛸',X,Y+r*.7)
+font='3em a'
+fillText(n,W/2,50)
+L&&(L--,strokeStyle='#0f0',beginPath(),moveTo(0,H),lineTo(W/2,Y),lineTo(W,H),stroke(),L==8&!B&abs(X-W/2)<W/15&&(B=30))},16)</script>
