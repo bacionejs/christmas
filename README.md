@@ -11,6 +11,8 @@
 
 ---
 
+🚨 Tested on Android Chrome tablet  
+
 | Bytes | Project | Directions |
 | :--- | :--- | :--- |
 | 5362 | [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) | Click to jump |
