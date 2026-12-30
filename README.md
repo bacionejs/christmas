@@ -6,13 +6,14 @@
 
 
 ---
-After opening an app, click anywhere.  
-  
-[Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) (5362 bytes)  
-[Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) (966 bytes)  
-[Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) (1006 bytes)  
-[New Year's Eve rave](https://bacionejs.github.io/christmas/rave.html) (870 bytes)   
-[Mar's Canyon Run](https://bacionejs.github.io/christmas/canyon.html) (986 bytes)   
+
+| Bytes | Project | Directions |
+| :--- | :--- | :--- |
+| 5362 | [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) | Click to jump |
+| 966 | [Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) | Click to jump |
+| 1006 | [Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) | Click to drop gifts |
+| 870 | [New Year's Eve rave](https://bacionejs.github.io/christmas/rave.html) | Click to start music |
+| 986 | [Mar's Canyon Run](https://bacionejs.github.io/christmas/canyon.html) | Click left/right for left/right, click middle to shoot (cooldown between shots) |
 
 
 ---
