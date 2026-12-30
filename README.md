@@ -11,7 +11,7 @@
 
 ---
 
-🚨 Tested on Android Chrome tablet  
+🚨 Tested on Android Chrome tablet in portrait mode 
 
 | Bytes | Project | Directions |
 | :--- | :--- | :--- |
