@@ -18,7 +18,7 @@
 | 5362 | [Christmas Curfew: The Misadventures of a Little Alien](https://bacionejs.github.io/christmas) | Click to jump |
 | 966 | [Christmas Curfew Small](https://bacionejs.github.io/christmas/small.html) | Click to jump |
 | 1006 | [Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) | Click to drop gifts |
-| 870 | [New Year's Eve rave](https://bacionejs.github.io/christmas/rave.html) | Click to start music |
+| 870 | [New Year's Eve Rave](https://bacionejs.github.io/christmas/rave.html) | Click to start music |
 | 969 | [Red Riff](https://bacionejs.github.io/christmas/canyon.html) | Click left/right side for left/right, click middle to shoot (cooldown between shots) |
 
 
