@@ -1,5 +1,4 @@
-<canvas id=c style=margin:-8px><script>
-with(c.getContext`2d`)with(Math)z=v=d=u=s=b=k=x=0,m=sin,p=t=>3*m(t*.15)+2*m(t*.37),onpointerdown=e=>(q=(3*e.x/w|0)-1)?v=q:k=k>0?k:99,setInterval(_=>{w=c.width=innerWidth,h=c.height=innerHeight,o=p(z+5)
+<canvas id=c style=margin:-8px><script>with(c.getContext`2d`)with(Math)z=v=d=u=s=b=k=x=0,m=sin,p=t=>3*m(t*.15)+2*m(t*.37),onpointerdown=e=>(q=(3*e.x/w|0)-1)?v=q:k=k>0?k:99,setInterval(_=>{w=c.width=innerWidth,h=c.height=innerHeight,o=p(z+5)
 k--
 d?--d||(x=o):(z+=.05,x+=v*.07,abs(x-o)>5&&(d=90,s=0))
 fillRect(0,0,w,h,fillStyle=d?'red':'#012')
