@@ -1,14 +1,12 @@
-﻿<canvas id=c style=margin:-8px><script>
-with(c.getContext`2d`)with(Math)z=v=d=u=s=b=k=0,x=4,m=sin,p=t=>3*m(t*.15)+2*m(t*.37),onpointerdown=e=>(q=(3*e.x/w|0)-1)?v=q:k||(k=99),
-setInterval(_=>{w=c.width=innerWidth,h=c.height=innerHeight,o=p(z+5)
-k&&k--
+<canvas id=c style=margin:-8px><script>
+with(c.getContext`2d`)with(Math)z=v=d=u=s=b=k=x=0,m=sin,p=t=>3*m(t*.15)+2*m(t*.37),onpointerdown=e=>(q=(3*e.x/w|0)-1)?v=q:k=k>0?k:99,setInterval(_=>{w=c.width=innerWidth,h=c.height=innerHeight,o=p(z+5)
+k--
 d?--d||(x=o):(z+=.05,x+=v*.07,abs(x-o)>5&&(d=90,s=0))
 fillRect(0,0,w,h,fillStyle=d?'red':'#012')
 for(i=30;i;fill(),beginPath(),i--){y=i-z%1,t=i+z|0
 for(a=0;a<w+9;a+=9)g=(a-w/2)*y*6/h+x,lineTo(a,h*.3+(max(-1,min(5,9-abs(g-p(t))))-m(g+t*.5)*.4)*h/2/y)
-strokeStyle=`hsl(20 90%${70-i*2}%)`,stroke(),fillStyle=`hsl(270 45%${32-i}%)`,lineTo(w,h),lineTo(0,h)}
-(b?!--b&&++s:u-z<4)&&(u=z+28)
-y=u-z,j=h*.45,g=w*(.5+.3*m(z/2)+(p(u)-x)/20),r=h/y*(b?1-b/40:.25)
+strokeStyle=`hsl(20 90%${70-i*2}%)`,stroke(),fillStyle=`hsl(270 45%${32-i}%)`,lineTo(w,h),lineTo(0,h)}(b?!--b&&++s:u-z<4)&&(u=z+28)
+j=h*.45,g=w*(.5+.3*m(z/2)+(p(u)-x)/20),r=h/(u-z)*(b?1-b/40:.25)
 font=r*2+'px a',fillText(b?'💥':'🛸',g-r,j+r*.7)
 font='3em a',fillText(s,9,50)
 k>89&&(strokeStyle='#0f0',moveTo(0,h),lineTo(w/2,j),lineTo(w,h),stroke(),k-98||b||abs(g-w/2)<w/15&&(b=30))},16)</script>
