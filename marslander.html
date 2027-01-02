@@ -1,0 +1,23 @@
+<style>*{margin:0;touch-action:none;background:#000}</style><canvas id=C><script>R=b=>Math.random()*b|0;Q=requestAnimationFrame
+N=_=>{B&&(f=f<0?20:f>100?120:f+20)
+B=u=y=e=i=W=0;S=H
+x=R(w);v=M;L=R(w-p)
+for(q=1;i<w;i++)i==L?(s=0,e=L+p):i==e&&(s=(q=-q)*~R(4),e+=p+R(p)),G[i+1]=G[i]+(s*=(h=G[i]+s)>w-p|h<p?-1:1)}
+F=T=>{Q(F)
+d=Math.min(T-P,50)/1000;P=T
+if(W)return(W-=d)>0||N();(i-=d)<0&&(S=H);x=(x+w+u*d)%w;y+=(v=v>M?M:v+g*d)*d
+h=G[x|0];y>h-p&&(v-=g*d*.8,u*=.3**d)
+c=y>h;b=v>2*g|u*u>M*M/16|(x-L-p/2)**2>p*p/16
+B&c&b&&(f-=40,S='M'+[...Array(40)].map(_=>R(9)-4))
+with(C.getContext`2d`)C.width=C.height=w,strokeStyle=`hsl(${f} 99%50%)`,stroke(new Path2D('M'+G.map((h,i)=>[i,h]))),translate(x,y),rotate(u/240),scale(p/4,p/4),lineWidth=4/p,strokeStyle=b?'red':'#0ff',stroke(new Path2D(S))
+c&&(B?W=1:N())}
+w=Math.min(innerWidth,innerHeight);p=w/20|0;M=w/10;g=M/3
+G=[w*.7]
+P=B=0;f=20
+H='M0 0H-1L-2-1 0-4 2-1 1 0Z'
+onpointerup=e=>{f-=B=1
+v-=g
+u+=(k=e.x<w/2)?M/8:-M/8
+S=H+(k?'M-1.5 0H-2V-.5':'M1.5 0H2V-.5')
+i=.2}
+N();Q(F)</script>
