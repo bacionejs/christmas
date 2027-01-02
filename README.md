@@ -3,10 +3,12 @@
 
 <img src="https://github.com/user-attachments/assets/6d2d85a7-b293-469b-997a-7f314866daae" />
 
-<img width="1200" height="611" alt="1000030064" src="https://github.com/user-attachments/assets/5713e8f8-dd0a-4c6c-9521-0a0bf913e2a3" />
+<img src="https://github.com/user-attachments/assets/5713e8f8-dd0a-4c6c-9521-0a0bf913e2a3" />
 
 
-<img width="1200" height="1192" alt="1000030062" src="https://github.com/user-attachments/assets/1c148e75-ff46-49cb-a0e6-0ed6e427ac98" />
+<img src="https://github.com/user-attachments/assets/1c148e75-ff46-49cb-a0e6-0ed6e427ac98" />
+
+<img src="https://github.com/user-attachments/assets/b150a6d4-ec43-49ce-b9b8-26d8af1d5e93" />
 
 
 ---
@@ -20,7 +22,7 @@
 | 1006 | [Santa Delivers Gifts](https://bacionejs.github.io/christmas/santa.html) | Click to drop gifts |
 | 870 | [New Year's Eve Rave](https://bacionejs.github.io/christmas/rave.html) | Click to start music |
 | 893 | [Red Riff](https://bacionejs.github.io/christmas/canyon.html) | Click left/right side for left/right, click middle to shoot (cooldown between shots) |
-
+| 1019 | [Marslander](https://bacionejs.github.io/christmas/marslander.html) | Click left/right side of canvas for left/right. Mars gets greener faster if you save fuel and don't crash. |
 
 ---
 
